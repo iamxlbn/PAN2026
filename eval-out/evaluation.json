@@ -1,0 +1,490 @@
+{
+    "roc-auc": 0.998,
+    "brier": 0.991,
+    "c@1": 0.988,
+    "f1": 0.991,
+    "f05u": 0.99,
+    "mean": 0.992,
+    "confusion": [
+        [
+            1251,
+            26
+        ],
+        [
+            16,
+            2296
+        ]
+    ],
+    "_eval-model": {
+        "deepseek-r1-distill-qwen-32b": {
+            "roc-auc": null,
+            "brier": 0.998,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    106
+                ]
+            ]
+        },
+        "falcon3-10b-instruct": {
+            "roc-auc": null,
+            "brier": 1.0,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    113
+                ]
+            ]
+        },
+        "gemini-1.5-pro": {
+            "roc-auc": null,
+            "brier": 0.954,
+            "c@1": 0.938,
+            "f1": 0.968,
+            "f05u": 0.987,
+            "mean": 0.769,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    9,
+                    136
+                ]
+            ]
+        },
+        "gemini-2.0-flash": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    139
+                ]
+            ]
+        },
+        "gemini-pro": {
+            "roc-auc": null,
+            "brier": 0.995,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.799,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    59
+                ]
+            ]
+        },
+        "gemini-pro-paraphrase": {
+            "roc-auc": null,
+            "brier": 0.99,
+            "c@1": 0.986,
+            "f1": 0.993,
+            "f05u": 0.997,
+            "mean": 0.793,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    69
+                ]
+            ]
+        },
+        "gpt-3.5-turbo": {
+            "roc-auc": null,
+            "brier": 1.0,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    200
+                ]
+            ]
+        },
+        "gpt-4-turbo": {
+            "roc-auc": null,
+            "brier": 1.0,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    63
+                ]
+            ]
+        },
+        "gpt-4-turbo-paraphrase": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    59
+                ]
+            ]
+        },
+        "gpt-4.5-preview": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    45
+                ]
+            ]
+        },
+        "gpt-4o": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    209
+                ]
+            ]
+        },
+        "gpt-4o-mini": {
+            "roc-auc": null,
+            "brier": 1.0,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    214
+                ]
+            ]
+        },
+        "human": {
+            "roc-auc": null,
+            "brier": 0.984,
+            "c@1": 0.98,
+            "f1": 0.0,
+            "f05u": 0.0,
+            "mean": 0.393,
+            "confusion": [
+                [
+                    1251,
+                    26
+                ],
+                [
+                    0,
+                    0
+                ]
+            ]
+        },
+        "llama-2-70b-chat": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    65
+                ]
+            ]
+        },
+        "llama-2-7b-chat": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    72
+                ]
+            ]
+        },
+        "llama-3.1-8b-instruct": {
+            "roc-auc": null,
+            "brier": 0.977,
+            "c@1": 0.968,
+            "f1": 0.984,
+            "f05u": 0.994,
+            "mean": 0.784,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    5,
+                    153
+                ]
+            ]
+        },
+        "llama-3.3-70b-instruct": {
+            "roc-auc": null,
+            "brier": 1.0,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    54
+                ]
+            ]
+        },
+        "ministral-8b-instruct-2410": {
+            "roc-auc": null,
+            "brier": 1.0,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    139
+                ]
+            ]
+        },
+        "mistral-7b-instruct-v0.2": {
+            "roc-auc": null,
+            "brier": 0.998,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    68
+                ]
+            ]
+        },
+        "mixtral-8x7b-instruct-v0.1": {
+            "roc-auc": null,
+            "brier": 0.987,
+            "c@1": 0.986,
+            "f1": 0.993,
+            "f05u": 0.997,
+            "mean": 0.793,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    1,
+                    69
+                ]
+            ]
+        },
+        "o3-mini": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    132
+                ]
+            ]
+        },
+        "qwen1.5-72b-chat-8bit": {
+            "roc-auc": null,
+            "brier": 0.999,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    63
+                ]
+            ]
+        },
+        "text-bison-002": {
+            "roc-auc": null,
+            "brier": 1.0,
+            "c@1": 1.0,
+            "f1": 1.0,
+            "f05u": 1.0,
+            "mean": 0.8,
+            "confusion": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    0,
+                    69
+                ]
+            ]
+        }
+    },
+    "_eval-genre": {
+        "essays": {
+            "roc-auc": 0.999,
+            "brier": 0.992,
+            "c@1": 0.989,
+            "f1": 0.993,
+            "f05u": 0.992,
+            "mean": 0.993,
+            "confusion": [
+                [
+                    127,
+                    5
+                ],
+                [
+                    2,
+                    531
+                ]
+            ]
+        },
+        "fiction": {
+            "roc-auc": 0.998,
+            "brier": 0.994,
+            "c@1": 0.992,
+            "f1": 0.992,
+            "f05u": 0.995,
+            "mean": 0.994,
+            "confusion": [
+                [
+                    925,
+                    3
+                ],
+                [
+                    12,
+                    897
+                ]
+            ]
+        },
+        "news": {
+            "roc-auc": 0.997,
+            "brier": 0.984,
+            "c@1": 0.982,
+            "f1": 0.989,
+            "f05u": 0.983,
+            "mean": 0.987,
+            "confusion": [
+                [
+                    199,
+                    18
+                ],
+                [
+                    2,
+                    868
+                ]
+            ]
+        }
+    }
+}
