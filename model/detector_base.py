@@ -12,10 +12,16 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+from __future__ import annotations
+
 import typing as t
 import types
 
-import torch
+try:
+    import torch
+except ImportError:
+    torch = None
+
 import numpy as np
 
 __all__ = ['DetectorBase']
@@ -155,7 +161,7 @@ def _to_numpy(data, dtype: t.Type = np.float32):
     """
     Convert Torch Tensor or Numpy array to a Python type if necessary.
     """
-    if isinstance(data, torch.Tensor):
+    if torch is not None and isinstance(data, torch.Tensor):
         data = data.float().cpu().numpy().astype(dtype)
     elif isinstance(data, np.ndarray):
         return data.astype(dtype)
